@@ -33,11 +33,11 @@ def emotion_detector(text_to_analyze):
         sadness_score = None
         dominant_emotion = None
     final_response = {
-        'anger_score': anger_score,
-        'disgust_score': disgust_score,
-        'fear_score': fear_score,
-        'joy_score': joy_score,
-        'sadness_score': sadness_score,
+        'anger': anger_score,
+        'disgust': disgust_score,
+        'fear': fear_score,
+        'joy': joy_score,
+        'sadness': sadness_score,
         'dominant_emotion': formatted_response['dominant_emotion'] if 'dominant_emotion' in formatted_response else None
     }
 
