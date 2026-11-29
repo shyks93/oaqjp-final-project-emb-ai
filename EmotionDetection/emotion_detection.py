@@ -25,6 +25,13 @@ def emotion_detector(text_to_analyze):
             formatted_response['dominant_emotion'] = 'joy'
         else:
             formatted_response['dominant_emotion'] = 'sadness'
+    elif response.status_code == 400:
+        anger_score = None
+        disgust_score = None
+        fear_score = None
+        joy_score = None
+        sadness_score = None
+        dominant_emotion = None
     else:
         anger_score = None
         disgust_score = None
